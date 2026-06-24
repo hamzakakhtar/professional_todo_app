@@ -1,0 +1,4 @@
+#Mon Jun 22 17:14:34 PKT 2026
+base.0=/Volumes/E/full_desgin_todo/build/app/intermediates/dex/release/minifyReleaseWithR8/classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

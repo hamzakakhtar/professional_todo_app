@@ -1,0 +1,15 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/hamzakakhtar/.pub-cache/hosted/pub.dev/android_alarm_manager_plus-4.0.8/android/src/main/AndroidManifest.xml:1:1-69
+INJECTED from /Users/hamzakakhtar/.pub-cache/hosted/pub.dev/android_alarm_manager_plus-4.0.8/android/src/main/AndroidManifest.xml:1:1-69
+	package
+		ADDED from /Users/hamzakakhtar/.pub-cache/hosted/pub.dev/android_alarm_manager_plus-4.0.8/android/src/main/AndroidManifest.xml:1:11-66
+		INJECTED from /Users/hamzakakhtar/.pub-cache/hosted/pub.dev/android_alarm_manager_plus-4.0.8/android/src/main/AndroidManifest.xml
+uses-sdk
+INJECTED from /Users/hamzakakhtar/.pub-cache/hosted/pub.dev/android_alarm_manager_plus-4.0.8/android/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/hamzakakhtar/.pub-cache/hosted/pub.dev/android_alarm_manager_plus-4.0.8/android/src/main/AndroidManifest.xml
+INJECTED from /Users/hamzakakhtar/.pub-cache/hosted/pub.dev/android_alarm_manager_plus-4.0.8/android/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/hamzakakhtar/.pub-cache/hosted/pub.dev/android_alarm_manager_plus-4.0.8/android/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/hamzakakhtar/.pub-cache/hosted/pub.dev/android_alarm_manager_plus-4.0.8/android/src/main/AndroidManifest.xml
